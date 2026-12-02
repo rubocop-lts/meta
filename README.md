@@ -1,24 +1,6 @@
-# Superceded by kettle-dev family of tools
+# :warning: Archived: Superceded by kettle-dev family of tools
 
-See [kettle-dev](https://github.com/kettle-dev)!
-
-<p>
-    <a href="https://rubocop.org#gh-light-mode-only"  target="_blank" rel="noopener">
-      <img height="120px" src="https://github.com/rubocop-lts/meta/raw/main/docs/images/logo/rubocop-light.svg?raw=true" alt="RuboCop logo">
-    </a>
-    <a href="https://rubocop.org#gh-dark-mode-only"  target="_blank" rel="noopener">
-      <img height="120px" src="https://github.com/rubocop-lts/meta/raw/main/docs/images/logo/rubocop-dark.svg?raw=true" alt="RuboCop logo">
-    </a>
-    <a href="https://www.ruby-lang.org/" target="_blank" rel="noopener">
-      <img height="120px" src="https://github.com/rubocop-lts/meta/raw/main/docs/images/logo/ruby-logo.svg?raw=true" alt="Ruby logo">
-    </a>
-    <a href="https://semver.org/#gh-light-mode-only" target="_blank" rel="noopener">
-      <img height="120px" src="https://github.com/rubocop-lts/meta/raw/main/docs/images/logo/semver-light.svg?raw=true" alt="SemVer logo">
-    </a>
-    <a href="https://semver.org/#gh-dark-mode-only" target="_blank" rel="noopener">
-      <img height="120px" src="https://github.com/rubocop-lts/meta/raw/main/docs/images/logo/semver-dark.svg?raw=true" alt="SemVer logo">
-    </a>
-</p>
+## See [kettle-dev](https://github.com/kettle-dev)!
 
 # RuboCop-LTS Meta
 
