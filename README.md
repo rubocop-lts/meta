@@ -1,3 +1,7 @@
+# Superceded by kettle-dev family of tools
+
+See [kettle-dev](https://github.com/kettle-dev)!
+
 <p>
     <a href="https://rubocop.org#gh-light-mode-only"  target="_blank" rel="noopener">
       <img height="120px" src="https://github.com/rubocop-lts/meta/raw/main/docs/images/logo/rubocop-light.svg?raw=true" alt="RuboCop logo">
